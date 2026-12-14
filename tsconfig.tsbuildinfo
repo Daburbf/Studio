@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/cinemahall3d.tsx","./src/components/comparetray.tsx","./src/components/seatmap.tsx","./src/data/cinemas.ts","./src/data/films.ts","./src/utils/cinemaaudio.ts","./src/utils/optics.ts"],"version":"5.9.3"}
